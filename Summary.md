@@ -2,7 +2,7 @@ Welcome to the EasyGramFetch wiki!
 
 This project was designed to make downloading and storing any type of Instagram media file easy and convinient.
 
-### It consists of three layers ->
+### The Three layers of the project:
 
 
 **Messenger Webhook**
