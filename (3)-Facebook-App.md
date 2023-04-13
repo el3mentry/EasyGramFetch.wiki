@@ -6,9 +6,10 @@ Meta Webhooks are real-time notifications that allow you to get information abou
 ### How to setup Webhooks for an Instagram account and use it to receive messages from people:
 
 https://developers.facebook.com/docs/messenger-platform/instagram/sample-experience
+Read the section where the "Requirements to deploy an Instagram app" is listed. Follow the article further to create a sample webhook connection.
 
 https://developers.facebook.com/docs/messenger-platform/webhooks
-
+Follow the entire article to successfully implement Webhooks in your VM.
 
 ## Access Requirements:
 
