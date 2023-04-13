@@ -1,12 +1,23 @@
-You would need a Domain Registrar and delete old nameservers.
+Your server must be able to process two types of HTTPS requests: Verification Requests & Event Notifications. Since both requests use HTTPs, your server must have a valid TLS or SSL certificate correctly configured and installed. Self-signed certificates are not supported.
 
-Use default nameservers. Add DNS records according to what is given in the new server custom domain procedure. 
+Github Student Pack also provides with a free Domain name valid for 1 year along with SSL certificates which is valid for the same duration.
 
-Wait for a few minutes before verifying.
-Now in the new host, connect the imported domain to the virtual machine by creating the DNS records and also applying the given ‘nameserver’ urls to the domain register settings. Wait at least a few hours for the settings to apply.
+Register the Domain name and generate the SSL certificate for the domain name.
+
+## Point the domain to the VM
+
+**Host your domain in Azure DNS:**
 
 https://learn.microsoft.com/en-us/azure/dns/dns-delegate-domain-azure-dns
-https://learn.microsoft.com/en-us/azure/virtual-machines/custom-domain
-[ Delegation of DNS Zones : https://learn.microsoft.com/en-us/azure/dns/dns-domain-delegation ]
 
-Add A name record in the DNS setting of your server provider. [update nameservers on domain registrar, now nameserver is getting redirected to server provider (azure/digital ocean), now point the domain from to an IP address using A name record which will added in the server provider DNS settings]
+**Add Custom Domain to Azure VM:**
+
+https://learn.microsoft.com/en-us/azure/virtual-machines/custom-domain
+
+Make sure to create A records in the Azure DNS Zone. An A record maps a domain to the physical IP address of the computer hosting that domain and the Internet traffic uses the A record to find the computer hosting your domain's DNS settings.
+
+Wait at least a few hours for the settings to apply.
+
+***
+
+If you are confused regarding DNS, **Delegation of DNS Zones** : [ https://learn.microsoft.com/en-us/azure/dns/dns-domain-delegation ](https://learn.microsoft.com/en-us/azure/dns/dns-domain-delegation)
