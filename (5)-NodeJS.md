@@ -1,3 +1,8 @@
+# Recommendation:
+
+It is recommended to start the server instance inside a tmux instance before running the server. This will make sure your server will keep running in the background.
+
+
 # Description:
 
 This server acts as a middleware to send information from Apache web server to the python server (flask-server) to enable scraping and sending the contents to discord.
