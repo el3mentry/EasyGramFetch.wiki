@@ -47,7 +47,7 @@ It tries to get the link of these types of medias, downloads them and prepares t
 Executing the above command will start a http server listening at the PORT 5000. Make sure the port is already not occupied by any other program. If it is, either terminate the program, or make changes in the flask-server/server.py file. Also make sure the server keeps on running forever just like the node-server. A multiplexer program like [tmux](https://github.com/tmux/tmux/wiki) is recommended.
 
 
-# .env Setup steps:
+# .env Setup:
 
 1. Create a file named `.env` inside the flask-server directory.
 
