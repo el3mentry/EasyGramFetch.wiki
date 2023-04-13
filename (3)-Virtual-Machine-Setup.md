@@ -39,7 +39,9 @@ This is the phase which you can complete after completing the [Step (1)](https:/
 
         $ sudo apt install apache2
 
-2. Configure the file (000-default.conf) under `/etc/apache2/sites-enabled` in the following format:
+2. You have to upload your SSL Certificate files inside your `$HOME` directory. You can use the File Transfer Protocol to transfer your certificates from local to remote. `sftp` or similar commands might be useful in this scenario.
+
+3. Configure the file (000-default.conf) under `/etc/apache2/sites-enabled` in the following format:
 
         <VirtualHost *:443>
             # The ServerName directive sets the request scheme, hostname and port that
@@ -89,7 +91,7 @@ This is the phase which you can complete after completing the [Step (1)](https:/
             Redirect permanent / https://easygramfetch.live/
         </VirtualHost>
     
-3. Traverse inside your `sites-enabled` directory from the terminal and type all the mentioned commands:
+4. Traverse inside your `sites-enabled` directory from the terminal and type all the mentioned commands:
 
         $ sudo a2ensite 000-default.conf
         $ sudo a2enmod ssl
@@ -97,19 +99,19 @@ This is the phase which you can complete after completing the [Step (1)](https:/
         $ sudo a2enmod proxy_balancer
         $ sudo a2enmod proxy_http
 
-4. Restart the apache2 webserver and check for the status.
+5. Restart the apache2 webserver and check for the status.
 
         $ sudo systemctl restart apache2
         $ sudo systemctl status apache2
     
     *Note*: If you see the status of the server has failed, please go through the logs.
 
-5. Install `FFMPEG`:
+6. Install `FFMPEG`:
 
         $ sudo apt install ffmpeg
 
-6. Install Python3, Pip, and venv:
+7. Install Python3, Pip, and venv:
 
         $ sudo apt install python3 python3-pip python3-venv
 
-7. Install NodeJS from [here](https://github.com/nodesource/distributions#debinstall). 
+8. Install NodeJS from [here](https://github.com/nodesource/distributions#debinstall). 
