@@ -18,6 +18,8 @@ Scraping is supported on the following media types - Single Posts, Carousel Post
 
 In order to scrape the content, the link which was provided by the nodejs server would be appended with “/?__a=1&__d=dis”. This will provide the JSON content which further provides the source links that Instagram uses to show its contents.
 
+NOTE: the above endpoint that returns URLs in JSON format does not need a login state in Local but it needs it in a Server instance.
+
 ### Discord Webhook
 
 The file is sent to Discord Text Channel using Webhook URL of a channel.
