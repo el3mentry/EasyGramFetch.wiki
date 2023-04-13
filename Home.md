@@ -43,20 +43,20 @@ File consisting the dependencies that need to run the ‘index.js’ file. To in
 * **Server.py** (execution point) : 
 Entrypoint of flask server.
 
+* **Scrape.py** : 
+This file is responsible for using playwright, logging into a bot Instagram account, saving the cookies of login information for its further usage, getting the post url, appending it with “?__a=1&d=dis”, receiving the json content and then sending it to parse.py` for the extracting source URLs of the media.
+
+* **Parse.py** : 
+This file generally works on the json data that it gets from 'scrape.py'. This file tries to fetch the source urls where the media are hosted. The most important function is ‘parse_urls_in_json’ because it first scrapes the image source urls, then if not found, it goes for the video and at the end, it tries to get the carousel contents. It returns a list to the caller function with a list.
+
 * **Discord.py** : 
 File consists of a function ‘send_to_discord’ that handles sending the content to discord using a specific channel’s webhook.
 
 * **File.py** : 
 This file is responsible for downloading the media file in the directory. The most important function in this file is ‘download_send_remove’ because it first temporarily downloads the files, compresses the file if it's needed, sends the file to discord and removes the temporarily downloaded file from the server.
 
-* **Parse.py** : 
-This file generally works on the json data that the server gets from the “?__a=1&__d=dis” appended url. This file tries to fetch the source urls where the media are hosted. The most important function is ‘parse_urls_in_json’ because it first scrapes the image source urls, then if not found, it goes for the video and at the end, it tries to get the carousel contents. It returns a list to the caller function with a list.
+* **Video_Compressor.py**  : 
+This file is responsible for video compression using ffmpeg.
 
 * **Requirements.txt** : 
 File with all the requirements for the flask server.
-
-* **Scrape.py** : 
-This file is responsible for logging into the EasyGramFetch instagram account using playwright, saves the cookies of login information for its further usage, get the post url, append it with “?__a=1&d=dis”, receive the json content and send it to parse.py for the further source urls of the media.
-
-* **Video_Compressor.py**  : 
-This file is responsible for video compression using ffmpeg.
