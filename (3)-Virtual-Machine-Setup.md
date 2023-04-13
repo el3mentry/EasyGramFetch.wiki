@@ -65,7 +65,7 @@ This is the phase which you can complete after completing the [Step (1)](https:/
 
             ServerAdmin webmaster@localhost
             DocumentRoot /var/www/html
-            ServerName ---------- YOUR SERVERNAME GOES HERE ----------
+            ServerName ---------- YOUR DOMAIN NAME GOES HERE ----------
 
             SSLEngine on
             SSLCertificateFile ---------- YOUR CERTIFICATE (.SRT) FILE PATH ----------
@@ -98,7 +98,7 @@ This is the phase which you can complete after completing the [Step (1)](https:/
         # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
     
         <VirtualHost *:80>
-            ServerName ---------- YOUR SERVER NAME ----------
+            ServerName ---------- YOUR DOMAIN NAME ----------
             Redirect permanent / ---------- YOUR URL (HTTPS) ----------
         </VirtualHost>
     
