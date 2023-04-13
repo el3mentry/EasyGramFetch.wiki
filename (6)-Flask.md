@@ -1,3 +1,8 @@
+# Recommendation:
+
+It is recommended to start the server instance inside a tmux instance before running the server. This will make sure your server will keep running in the background.
+
+
 # Description:
 
 This is the main server which is responsible for receiving the processed information sent from node-server and further process them to get the files required to send to discord after scraping.
