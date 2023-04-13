@@ -7,13 +7,12 @@ As of April 2023, the package also provides with DigitalOcean $200 credits with 
 
 ## Setup of VM
 
-Setting up a VM is quite easy. Make sure your VM uses atleast 2GB RAM initially. After the entire setup is done, you can downgrade your server resources.
-Use this tutorial if you are not familiar with VM setup procedure:
-Make sure the bot IG account and the server are from the same region to avoid suspicion detection.
+Setting up a VM is quite easy. Make sure your VM uses atleast 2GB RAM initially. Also, make sure the bot IG account and the server are from the same region to avoid suspicion detection.After the entire setup is done, you can downgrade your server resources.
 
+Use this tutorial if you are not familiar with VM setup procedure:
 https://learn.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal?tabs=ubuntu
 
-(While setting up the VM, please make sure your public key & private key files are stored securely in your .ssh folder.)
+While setting up the VM, please make sure your public key & private key files are stored securely in your .ssh folder.
 
 ## Connecting to your VM
 
