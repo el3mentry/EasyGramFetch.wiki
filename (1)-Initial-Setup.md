@@ -24,12 +24,12 @@ You can also use this command to connect to your VM : `ssh -i C:\\Users\\harsh\\
 
 ### Permissions
 
-Local ssh public key file should have - `700` permission, local ssh private key file should have - `644` permission.
+* Local ssh public key file should have - `700` permission, local ssh private key file should have - `644` permission.
 
-Server ssh public key should be inside of `authorised_keys` file in .ssh/ directory.
-THe file should be `600` permission while the .ssh/ directory should be `700`.
+* To have other people connect to your VM make sure that their ssh public key is inside of `authorised_keys` file in .ssh/ directory.
+The file should be `600` permission while the .ssh/ directory should be `700`.
 
-Change permissions using the `chmod` command.
+* Change permissions using the `chmod` command.
 
 
 Sometimes it might be necessary to have server folder and files not owned by the ‘root’ user but the normal user. change the owner using the `chown` command.
