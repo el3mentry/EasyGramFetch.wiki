@@ -39,7 +39,7 @@ It tries to get the link of these types of medias, downloads them and prepares t
         $ playwright install
         $ playwright install-deps
 
-6. Run the below command:
+6. Run the below command to run the server. (reminder: Use a tmux instance):
 
         $ python3 server.py
 
