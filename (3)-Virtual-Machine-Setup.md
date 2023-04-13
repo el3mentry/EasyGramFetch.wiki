@@ -87,8 +87,8 @@ This is the phase which you can complete after completing the [Step (1)](https:/
         # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
     
         <VirtualHost *:80>
-            ServerName ---------- Your Server name ----------
-            Redirect permanent / ---------- Your URL (HTTPS) ----------
+            ServerName ---------- YOUR SERVER NAME ----------
+            Redirect permanent / ---------- YOUR URL (HTTPS) ----------
         </VirtualHost>
     
 4. Traverse inside your `sites-enabled` directory from the terminal and type all the mentioned commands:
