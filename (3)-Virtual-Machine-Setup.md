@@ -41,7 +41,7 @@ This is the phase which you can complete after completing the [Step (1)](https:/
 
 2. You have to upload your SSL Certificate files inside your `$HOME` directory. You can use the File Transfer Protocol to transfer your certificates from local to remote. `sftp` or similar commands might be useful in this scenario.
 
-3. Configure the file (000-default.conf) under `/etc/apache2/sites-enabled` in the following format:
+3. Configure the file (000-default.conf) under `/etc/apache2/sites-enabled` in the following format by filling up the necessities like your servername, your ssl certificates and your newly bought URL (HTTPS Required).
 
         <VirtualHost *:443>
             # The ServerName directive sets the request scheme, hostname and port that
@@ -88,7 +88,7 @@ This is the phase which you can complete after completing the [Step (1)](https:/
     
         <VirtualHost *:80>
             ServerName ---------- Your Server name ----------
-            Redirect permanent / ---------- Your HTTPS Server Link ----------
+            Redirect permanent / ---------- Your URL (HTTPS) ----------
         </VirtualHost>
     
 4. Traverse inside your `sites-enabled` directory from the terminal and type all the mentioned commands:
