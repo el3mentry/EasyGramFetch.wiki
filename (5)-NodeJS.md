@@ -20,12 +20,7 @@ The python server thus handles afterwards.
 
         $ npm install
 
-
-# Usage:
-
-1. Make sure you are inside this particular directory and you've also performed the setup completely.
-
-2. Run the below command to start the node server (reminder: use a tmux instance):
+3. Run the below command to start the node server (reminder: use a tmux instance):
         
         $ node index.js
 
