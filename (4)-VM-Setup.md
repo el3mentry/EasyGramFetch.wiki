@@ -125,6 +125,10 @@ This is the phase which you can complete after completing the [Step (1)](https:/
 
         $ sudo apt install python3 python3-pip python3-venv
 
-8. Install NodeJS from [here](https://github.com/nodesource/distributions#debinstall). 
+8. Install NodeJS from [here](https://github.com/nodesource/distributions#debinstall). the link will contain the following commands:
+
+        $ curl -fsSL https://deb.nodesource.com/setup_19.x | sudo -E bash -
+        $ sudo apt-get install -y nodejs
+
 
 Reference : [ https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension-ubuntu-20-04 ](https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension-ubuntu-20-04)
