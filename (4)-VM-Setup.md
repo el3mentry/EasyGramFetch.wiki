@@ -132,3 +132,20 @@ This is the phase which you can complete after completing the [Step (1)](https:/
 
 
 Reference : [ https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension-ubuntu-20-04 ](https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension-ubuntu-20-04)
+
+
+***
+
+# Other useful commands:
+
+
+* For listening to actively running ports on the VM:
+`sudo lsof -i -P -n | grep -i listen`
+
+
+* For actively watching apache access log file:
+`tail -f /var/log/apache2/access.log`
+
+
+* For seeing the list of files in a directory in human-readable format:
+`la -lah`
