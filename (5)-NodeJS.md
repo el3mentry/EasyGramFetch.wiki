@@ -25,7 +25,7 @@ The python server thus handles afterwards.
 
 1. Make sure you are inside this particular directory and you've also performed the setup completely.
 
-2. Run the below command to start the node server:
+2. Run the below command to start the node server (reminder: use a tmux instance):
         
         $ node index.js
 
