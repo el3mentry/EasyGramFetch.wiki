@@ -1,6 +1,6 @@
 Welcome to the EasyGramFetch wiki!
 
-EasyGramFetch is designed to make downloading & storing any type of Instagram media file easy and convinient.
+EasyGramFetch is designed to make downloading & storing any type of Instagram media file easy and convenient.
 
 # The three layers of the project:
 
