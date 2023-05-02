@@ -1,12 +1,12 @@
 Welcome to the EasyGramFetch wiki!
 
-EasyGramFetch is designed to make downloading & storing any type of Instagram media entity easy and convenient. Download any type of Instagram post by **simply using the share / direct** buttom (available in every type of post) , to share the post to an instagram account which will be used to trigger a webhook in a virtual server. The server will receive the post, retreive the permalink from the post, scrape the source URL from the permalink, download the file and then use Discord webhook to send & store the file in a discord channel.
+EasyGramFetch is designed to make downloading & storing any type of Instagram media entity easy and convenient. Download any type of Instagram post by **simply using the share / direct** buttom (available in every type of post) , to share the post to an instagram account which will be used to trigger a webhook in a virtual machine. The VM will receive the post, retreive the permalink from the post, scrape the source URL from the permalink, download the file and then use Discord webhook to send & store the file in a discord channel.
 
 # The three layers of the project:
 
 ### Instgram Webhook integration
 
-A virtual server (which accepts POST requests from Instagram) runs a NodeJS server on the default 1337 port. The NodeJS server consists of an endpoint ‘/webhook’ that will get any incoming requests from IG in json serialised form, which will contain the IG media post object.
+A VM (which accepts POST requests from Instagram) runs a NodeJS server on the default 1337 port. The NodeJS server consists of an endpoint ‘/webhook’ that will get any incoming requests from IG in json serialised form, which will contain the IG media post object.
 
 The endpoint receives webhook events from the IG platform through POST requests and it parses the received object to obtain the URL. Following that it sends the required data (permalink, senderid) to the scraping server through a POST request.
 
