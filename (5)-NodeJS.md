@@ -3,7 +3,7 @@ This server acts as a middleware between Apache web server and the Flask server 
 This end works by listening to a particular port, 1337 (default), that receives the information from port 443 (default for HTTPS) where Instagram sends the information on receiving a message. It parses that information and sends the SenderID, URL (in text form) to the running flask server (uses Python).
 
 
-# Get SenderID of associated accounts:
+# SenderID of associated IG accounts:
 
 1. Before executing the `index.js` file, run the `getSenderId.js` using:
 
