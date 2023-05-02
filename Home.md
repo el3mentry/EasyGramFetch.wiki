@@ -6,9 +6,11 @@ EasyGramFetch is designed to make downloading & storing any type of Instagram me
 
 ### Instgram Webhook integration
 
-The server which accepts POST requests from IG runs on a node.js server on the default 1337 port. An endpoint receives webhook events from the IG platform through POST requests and it parses the message. Following that it sends the required data to the scraping server running through another POST request.
+A virtual server (which accepts POST requests from Instagram) runs a NodeJS server on the default 1337 port. The NodeJS server consists of an endpoint ‘/webhook’ that will get any incoming requests from IG in json serialised form, which will contain the IG media post object.
 
-The NodeJS server consists of an endpoint ‘/webhook’ that will get any incoming requests from IG in json serialised form, which will contain the permalink of our IG media post.
+The endpoint receives webhook events from the IG platform through POST requests and it parses the received object to obtain the URL. Following that it sends the required data (permalink, senderid) to the scraping server through a POST request.
+
+
 
 ### Scraping
 
