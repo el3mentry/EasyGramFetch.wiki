@@ -33,32 +33,38 @@ The file is sent to Discord Text Channel using Webhook URL of a channel. The lim
 
 ### node-server : 
 
-* **Index.js** (execution point) : 
+* **index.js** (execution point) : 
 This file is the entry point of nodejs server. The ‘npm start’ command executes the script under package.json that fires this file and starts up the server at port 1337.
- 
-* **Package.json and Package-json.lock** : 
+
+* **getURLFromMessageEntry.js** :
+File that acts as a bridge between getURLFromPost.js and index.js (the execution entry). Receives Instagram Body object that consists of the information required to trigger.
+
+* **getURLFromPost.js** :
+File consisting of the logic that is required to get the url of the post which was sent to the business account. The `scrapeURLFromPost` function automates the behaviour of opening and clicking a single post in the exact way a human does. By this, the post gets loaded and gets the url of the post which gets sent to the python server afterwards.
+
+* **package.json and package-json.lock** : 
 File consisting the dependencies that need to run the ‘index.js’ file. To install the dependencies, execute ‘npm install’
 
 
 ### flask-server : 
 
-* **Server.py** (execution point) : 
+* **server.py** (execution point) : 
 Entrypoint of flask server.
 
-* **Scrape.py** : 
+* **scrape.py** : 
 This file is responsible for using playwright, logging into a bot Instagram account, saving the cookies of login information for its further usage, getting the post url, appending it with “?__a=1&d=dis”, receiving the json content and then sending it to parse.py` for the extracting source URLs of the media.
 
-* **Parse.py** : 
+* **parse.py** : 
 This file generally works on the json data that it gets from 'scrape.py'. This file tries to fetch the source urls where the media are hosted. The most important function is ‘parse_urls_in_json’ because it first scrapes the image source urls, then if not found, it goes for the video and at the end, it tries to get the carousel contents. It returns a list to the caller function with a list.
 
-* **Discord.py** : 
+* **discord.py** : 
 File consists of a function ‘send_to_discord’ that handles sending the content to discord using a specific channel’s webhook.
 
-* **File.py** : 
+* **file.py** : 
 This file is responsible for downloading the media file in the directory. The most important function in this file is ‘download_send_remove’ because it first temporarily downloads the files, compresses the file if it's needed, sends the file to discord and removes the temporarily downloaded file from the server.
 
-* **Video_Compressor.py**  : 
+* **video_compressor.py**  : 
 This file is responsible for video compression using ffmpeg.
 
-* **Requirements.txt** : 
+* **requirements.txt** : 
 File with all the requirements for the flask server.
