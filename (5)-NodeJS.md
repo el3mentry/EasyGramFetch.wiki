@@ -12,26 +12,36 @@ This end works by listening to a particular port 1337 (default), that receives t
 The python server thus handles afterwards.
 
 
+# Get SenderID of the associated accounts:
+
+1. Before executing the `index.js` file, run the `getSenderId.js` using:
+
+        $ node getSenderId.js
+
+2. This will print out the sender Id's of the current message sender.
+
+3. Afterwards, these senderids will be used in the .env setup.
+
+
 # .env Setup:
 
 1. Create a file named .env inside the node-server directory.
 
-2. Put the senderid and Instagram name in the following format:
+2. Put the senderid and Instagram name in the following format (Please do note Instagram username and name are different things):
 
-        SenderID: IGName (Note: Instagram Name is not the same as your Instagram username Instagram username)...
+        <SenderID>: <IGName>
 
 3. Put the credentials of the Instagram account to use to scrape:
 
-         USERNAME=SampleAccountUsername
-         PASSWORD=SampleAccountPassword
-
-  **Note:** If your username or password consists of `#`, then you can add `\` before that specific character to escape it. For eg:
-          
-         USERNAME=Very\#Cool\#Username
-         PASSWORD=very\#Cool\#Password
+         USERNAME=<SampleAccountUsername>
+         PASSWORD=<SampleAccountPassword>
 
 4. Save the file.
 
+**Note:** If your username or password consists of `#`, then you can add `\` before that specific character to escape it. For eg: 
+         
+         USERNAME=<\#Cool\#Username>
+         PASSWORD=<\#Cool\#Password>
 
 # Setup:
 
