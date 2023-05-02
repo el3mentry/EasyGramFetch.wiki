@@ -53,12 +53,12 @@ Executing the above command will start a http server listening at the PORT 5000.
 
 2. Put the credentials of the instagram account to use to scrape:
 
-        USERNAME=SampleAccountUsername
-        PASSWORD=SampleAccountPassword
+        USERNAME=<SampleAccountUsername>
+        PASSWORD=<SampleAccountPassword>
 
 3. For putting senderid mapped with discord webhook:
 
-        senderid=discord_webhook
+        <senderid>=<discord_webhook>
 
 
 **Note**: To have multiple mappings of sender id and discord webhooks, just append it to the end of the file.
