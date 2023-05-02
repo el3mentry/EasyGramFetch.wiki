@@ -42,6 +42,9 @@ File that acts as a bridge between getURLFromPost.js and index.js (the execution
 * **getURLFromPost.js** :
 File consisting of the logic that is required to get the url of the post which was sent to the business account. The `scrapeURLFromPost` function automates the behaviour of opening and clicking a single post in the exact way a human does. By this, the post gets loaded and gets the url of the post which gets sent to the python server afterwards.
 
+* **getSenderID.js** :
+This file is used to print the senderID for a particular user in the console. User sends a request to the instagram account, which triggers the webhook to send the request and its related data to the virtual server endpoint.
+
 * **package.json and package-json.lock** : 
 File consisting the dependencies that need to run the ‘index.js’ file. To install the dependencies, execute ‘npm install’
 
