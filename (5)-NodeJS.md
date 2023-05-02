@@ -12,17 +12,38 @@ This end works by listening to a particular port 1337 (default), that receives t
 The python server thus handles afterwards.
 
 
+# .env Setup:
+
+1. Create a file named .env inside the node-server directory.
+
+2. Put the senderid and Instagram name in the following format:
+
+        SenderID: IGName (Note: Instagram Name is not the same as your Instagram username Instagram username)...
+
+3. Put the credentials of the Instagram account to use to scrape:
+
+         USERNAME=SampleAccountUsername
+         PASSWORD=SampleAccountPassword
+
+4. Save the file.
+
+
 # Setup:
 
-1. Make sure you have Node JS (recommended: [binaries](https://github.com/nodesource/distributions)).
+1. Make sure you have NodeJS (recommended: [binaries](https://github.com/nodesource/distributions)).
 
 2. After traversing into this directory, run the following command to install the dependencies.
 
         $ npm install
 
-3. Run the below command to start the node server (reminder: use a tmux instance):
+3. Install the playwright dependencies:
+
+        $ npx playwright install 
+        $ npx playwright install-deps
+
+4. Make sure you have setup the dotenv and then run the below command to start the node server (reminder: use a tmux instance):
         
         $ node index.js
 
 
-Your server must be running by now, and it must run forever since this is a dependency that preprocesses the instagram sent information before sending them to the python server for scraping. 
+Your server must be running by now, and it must run forever since this is a dependency that pre-processes the Instagram sent information before sending them to the python server for scraping. 
