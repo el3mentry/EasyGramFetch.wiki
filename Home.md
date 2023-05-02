@@ -22,7 +22,7 @@ NOTE: the above endpoint that returns URLs in JSON format does not need a login 
 
 ### Discord Webhook
 
-The file is sent to Discord Text Channel using Webhook URL of a channel.
+The file is sent to Discord Text Channel using Webhook URL of a channel. The limit of the file size sent to Discord channel is 25 Megabytes.
 
 
 ***
