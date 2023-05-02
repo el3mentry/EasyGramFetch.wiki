@@ -1,10 +1,3 @@
-# Recommendation:
-
-It is recommended to start the server instance inside a tmux instance before running the server. This will make sure your server will keep running in the background.
-
-
-# Description:
-
 This is the main server which is responsible for receiving the processed information sent from node-server and further process them to get the files required to send to discord after scraping.
 
 This server runs at its default port (PORT: 5000) and listens for any incoming requests at its `/scrape` endpoint. After receiving the information, it tries to fetch/scrape the valuable media files from instagram and prepares them to send to discord. It uses a bot account that generally receives the link of the media for login and scraping down the medias. The credentials of this account must be present in a `.env` file that you have to create. To know the format of `.env`, follow the `.env Setup steps`.
@@ -61,4 +54,8 @@ Executing the above command will start a http server listening at the PORT 5000.
         <senderid>=<discord_webhook>
 
 
-**Note**: To have multiple mappings of sender id and discord webhooks, just append it to the end of the file.
+**Note**: 
+
+To have multiple mappings of senderId and discord webhooks, just append it to the end of the file.
+
+**It is recommended to start the server instance inside a tmux instance before running the server. This will make sure your server will keep running in the background.**
