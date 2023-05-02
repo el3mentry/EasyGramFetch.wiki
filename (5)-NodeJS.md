@@ -18,9 +18,11 @@ The python server thus handles afterwards.
 
         $ node getSenderId.js
 
-2. This will print out the sender Id's of the current message sender.
+2. You can send a message to the associated account that is responsible for triggering the webhook. This trigger will print out the sender Id's of the current message sender.
 
 3. Afterwards, these senderids will be used in the .env setup.
+
+4. Once completed fetching all the senderids, hit <kbd>ctrl</kbd>+<kbd>c</kbd> to stop the running server.
 
 
 # .env Setup:
