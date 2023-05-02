@@ -1,6 +1,6 @@
 Welcome to the EasyGramFetch wiki!
 
-EasyGramFetch is designed to make downloading & storing any type of Instagram media file easy and convenient.
+EasyGramFetch is designed to make downloading & storing any type of Instagram media entity easy and convenient. Download any type of Instagram post by simply using the share / direct buttom (available in every type of post) , to share the post to an instagram account which will be used to trigger a webhook in a virtual server. The server will receive the post, retreive the permalink from the post, scrape the source URL from the permalink, download the file and then use Discord webhook to send & store the file in a discord channel.
 
 # The three layers of the project:
 
