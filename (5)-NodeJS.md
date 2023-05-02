@@ -25,6 +25,11 @@ The python server thus handles afterwards.
          USERNAME=SampleAccountUsername
          PASSWORD=SampleAccountPassword
 
+  **Note:** If your username or password consists of `#`, then you can add `\` before that specific character to escape it. For eg:
+          
+         USERNAME=Very\#Cool\#Username
+         PASSWORD=very\#Cool\#Password
+
 4. Save the file.
 
 
