@@ -3,7 +3,9 @@ This server acts as a middleware between Apache web server and the Flask server 
 This end works by listening to a particular port, 1337 (default), that receives the information from port 443 (default for HTTPS) where Instagram sends the information on receiving a message. It parses that information and sends the SenderID, URL (in text form) to the running flask server (uses Python).
 
 
-# SenderID of associated IG accounts:
+# SenderID:
+
+Following is the process to get the senderId of the accounts that are able to trigger the IG Webhook and send the requests to the virtual server. Only the accounts that are added as a developer in the the IG app settings in `developers.facebook.com` can trigger the webhook by sending a message. Messages from any other account would not work.
 
 1. Before executing the `index.js` file, run the `getSenderId.js` using:
 
@@ -18,11 +20,11 @@ This end works by listening to a particular port, 1337 (default), that receives 
 
 # .env:
 
-1. Create a file named .env inside the node-server directory.
+1. Create a file named `.env` inside the node-server directory.
 
-2. Put the senderid & Instagram name in the following format (Please do note Instagram username and name are different things):
+2. Put the senderid & Instagram account handle in the following format (please note Instagram name & account handle / username are different):
 
-        <SenderID>: <IGName>
+    `<SenderID>:<IGName>`
 
 3. Put the credentials of the Instagram account to use to scrape:
 
@@ -31,10 +33,7 @@ This end works by listening to a particular port, 1337 (default), that receives 
 
 4. Save the file.
 
-**Note:** If your username or password consists of `#`, then you can add `\` before that specific character to escape it. For eg: 
-         
-         USERNAME=<\#Cool\#Username>
-         PASSWORD=<\#Cool\#Password>
+**Note:** If your username or password consists of `#`, then you can add `\` before that specific character to escape it.
 
 # Setup:
 
