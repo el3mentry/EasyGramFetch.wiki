@@ -2,14 +2,6 @@
 
 This is the phase which you can complete after completing the [Step (1)](https://github.com/rhitabratakarar/EasyGramFetch/wiki/(1)-Initial-Setup) and [Step (2)](https://github.com/rhitabratakarar/EasyGramFetch/wiki/(2)-Domain-Name,-SSL-Certificate).
 
-
-# Recommended Programs (Optional):
-
-1. A multiplexer program like [tmux](https://github.com/tmux/tmux/wiki) is recommended.
-
-2. With this, you can create two separate panes and keep each of the server running under a single tmux instance.
-
-
 # Pre-setup:
 
 1. First update and upgrade the system to the latest version.
